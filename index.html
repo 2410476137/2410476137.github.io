@@ -1,0 +1,140 @@
+<!DOCTYPE html> 
+<html lang="en"> 
+<head> 
+    <meta charset="UTF-8"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <title>Assignment1</title> 
+ 
+    <!-- Icons CDN --> 
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"> 
+ 
+    <style> 
+ 
+        body{ 
+            font-family: Arial, sans-serif; 
+            margin: 20px; 
+            text-align: center; 
+ 
+            /* Clean readable background */ 
+            background: linear-gradient(135deg, #1e3c72, #2a5298); 
+            color: white; 
+        } 
+ 
+        /* Photo */ 
+        .profile-img{ 
+            display: block; 
+            margin: 20px auto; 
+            width: 300px; 
+            height: 400px; 
+            object-fit: cover; 
+            border-radius: 10px; 
+ 
+            clip-path: inset(0 0 100% 0); 
+            animation: shutterOpen 3s ease forwards; 
+        } 
+ 
+        @keyframes shutterOpen{ 
+            from{ clip-path: inset(0 0 100% 0); } 
+            to{ clip-path: inset(0 0 0 0); } 
+        } 
+ 
+        /* Education */ 
+        .education{ 
+            background-color: black; 
+            color: red; 
+            padding: 20px; 
+            border-radius: 10px; 
+            width: 60%; 
+            margin: 20px auto; 
+        } 
+ 
+        /* Skills */ 
+        .skill{ 
+            display: inline-block; 
+            padding: 8px 15px; 
+            margin: 5px; 
+            border-radius: 20px; 
+            color: white; 
+            font-weight: bold; 
+        } 
+ 
+        .c{ background:#0d6efd; } 
+        .cpp{ background:#198754; } 
+        .java{ background:#ffc107; color:black; } 
+        .html{ background:#dc3545; } 
+ 
+        /* Social */ 
+        .social a{ 
+            display: inline-block; 
+            margin: 10px; 
+            font-size: 18px; 
+            text-decoration: none; 
+            color: white; 
+            font-weight: bold; 
+        } 
+ 
+        .social i{ 
+            margin-right: 6px; 
+            font-size: 20px; 
+        } 
+ 
+        a:hover{ 
+            color: #00e5ff; 
+        } 
+ 
+        /* remove ugly background text effect fix */ 
+        p, h1, h2{ 
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.5); 
+        } 
+ 
+    </style> 
+ 
+</head> 
+<body> 
+ 
+    <h1>WELCOME</h1> 
+ 
+    <p><strong>Name :</strong> MD KHADEMUL ISLAM</p> 
+    <p><strong>Nick Name :</strong> MURAD</p> 
+ 
+    <img src="./myphoto.jpeg" class="profile-img"> 
+ 
+    <p> 
+        I am a student of CSE at University of Rajshahi 
+    </p> 
+ 
+    <h2>Skills</h2> 
+ 
+    <div> 
+        <span class="skill c">C</span> 
+        <span class="skill cpp">C++</span> 
+        <span class="skill java">JAVA</span> 
+        <span class="skill html">HTML</span> 
+    </div> 
+ 
+    <h2>Social Media</h2> 
+ 
+    <div class="social"> 
+ 
+        <a href="https://www.facebook.com/"> 
+            <i class="bi bi-facebook"></i> Facebook 
+        </a> 
+ 
+        <a href="https://www.linkedin.com/"> 
+            <i class="bi bi-linkedin"></i> LinkedIn 
+        </a> 
+ 
+        <a href="https://codeforces.com/"> 
+            <i class="bi bi-code-slash"></i> Codeforces 
+        </a> 
+ 
+        <a href="https://github.com/"> 
+            <i class="bi bi-github"></i> GitHub 
+        </a> 
+ 
+    </div> 
+ 
+    <h2>THANK YOU</h2> 
+ 
+</body> 
+</html>
